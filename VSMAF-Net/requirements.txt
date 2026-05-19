@@ -1,0 +1,6 @@
+torch==1.13.1
+torchvision==0.14.1
+transformers==4.28.0
+causal-conv1d==1.0.0
+selective_scan==0.0.2
+mamba-ssm==1.0.1
